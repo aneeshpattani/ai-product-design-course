@@ -1,0 +1,67 @@
+---
+title: "Edge Cases & Failure Modes"
+module: 4
+chapter: "4.2"
+order: 2
+status: "published"
+estimatedMinutes: 8
+---
+
+## What could go wrong?
+
+The designs that ship well are the ones that handle the *unexpected* gracefully. Edge cases, error states, empty states, boundary conditions — these are where AI shines because it can systematically think through scenarios you'd naturally overlook.
+
+<Framework title="Edge Case Discovery">
+
+Ask AI to break your design with targeted prompts:
+
+- *"What could go wrong with this flow?"*
+- *"What happens when [extreme condition]?"*
+- *"Find 10 edge cases this design doesn't handle"*
+- *"What would a user with [unusual constraint] experience?"*
+- *"How does this break with 0 items? 1 item? 10,000 items?"*
+
+</Framework>
+
+## Categories of edge cases
+
+| Category | Examples |
+|---|---|
+| **Empty states** | No data yet, no results found, no permissions granted |
+| **Boundary conditions** | Very long names, very small screens, very large datasets |
+| **Error states** | Network failures, validation errors, timeouts, expired sessions |
+| **Permission states** | Read-only users, expired trials, blocked accounts |
+| **Timing states** | Loading, stale data, concurrent edits, timezone differences |
+| **Content extremes** | Missing images, excessive text, special characters, RTL languages |
+
+## Real Example
+
+A designer had finished a team member invitation flow. It looked clean. AI found 8 edge cases in 2 minutes:
+
+1. What if the invited user already has an account under a different email?
+2. What if the team has hit its member limit?
+3. What if the invitation email bounces?
+4. What if the inviter loses admin permissions between sending and the invite being accepted?
+5. What if the same person is invited twice by different admins?
+6. What if the company uses SSO and the invited user doesn't have an SSO account?
+7. What if the invitation link is shared publicly (security risk)?
+8. What if the invitee's organization blocks email from your domain?
+
+The designer had considered #1 and #2. The other 6 were genuinely new — and #4 and #7 were security-relevant issues that would have been caught much later in development.
+
+<Exercise title="Exercise: Break Your Own Design">
+
+Take a flow or feature you're currently designing.
+
+1. Ask AI to find **10 edge cases** it doesn't handle
+2. For each edge case, categorize it: cosmetic issue, usability problem, or critical failure
+3. For the critical failures, design the error state or fallback behavior
+4. Ask AI: *"Are there any edge cases I'm still missing?"*
+
+</Exercise>
+
+<Callout type="key" title="Reflection">
+Edge case discovery is one of the highest-ROI uses of AI in design. It takes 2 minutes to generate scenarios that would otherwise only surface during development or — worse — in production with real users.
+</Callout>
+
+> **Reusable Prompt**: *"Here's a user flow I've designed: [describe flow]. Find 10 edge cases this design doesn't handle. For each, describe: (1) the scenario, (2) what would happen currently, (3) severity (cosmetic/usability/critical), and (4) a suggested solution."*

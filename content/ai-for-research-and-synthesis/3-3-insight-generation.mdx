@@ -1,0 +1,81 @@
+---
+title: "Insight Generation"
+module: 3
+chapter: "3.3"
+order: 3
+status: "published"
+estimatedMinutes: 10
+---
+
+## Workflow 3: From data to action
+
+This is where AI becomes genuinely powerful — and genuinely dangerous. AI can help you make the leap from raw data to actionable insights, but only if you understand the difference between each level.
+
+<Framework title="The Insight Ladder">
+
+Each level builds on the one below:
+
+**Data** → Raw observations, quotes, metrics
+↓
+**Theme** → Patterns across multiple data points
+↓
+**Insight** → The *why* behind the pattern — what it means
+↓
+**Opportunity** → A product direction that addresses the insight
+↓
+**Experiment** → A testable way to validate the opportunity
+
+Most teams stop at Theme. The value is in climbing the full ladder.
+
+</Framework>
+
+## The critical leap: Data → Insight
+
+Data is not insight. This is the most important distinction in research.
+
+| Level | Example |
+|---|---|
+| **Data** | "8 of 10 users skipped the setup wizard" |
+| **Theme** | "Users avoid setup steps" |
+| **Insight** | "Users don't understand why setup matters — they want to see value before investing effort in configuration" |
+| **Opportunity** | "Show the product's value before asking for setup. Let users experience the core workflow, then prompt setup when they hit a limitation" |
+| **Experiment** | "A/B test: delayed setup (setup after first project) vs. current upfront setup. Measure completion rate and 7-day retention" |
+
+AI can help you climb each rung — but the leap from Theme to Insight requires your understanding of the user.
+
+## Real Example
+
+A designer had research data showing that users of a reporting tool frequently exported data to Excel.
+
+**AI at the Data level**: *"67% of users export reports to Excel at least weekly."*
+
+**AI at the Theme level**: *"Users prefer to work with data outside the app."*
+
+**Designer's Insight** (with AI assistance): *"Users export to Excel because our tool doesn't support the custom calculations and pivots they need for their specific reporting workflows. They're not 'preferring' Excel — they're working around our limitations."*
+
+**Opportunity** (AI + designer): *"Build a custom formula layer that lets users create the calculations they're currently doing in Excel, within the app."*
+
+**Experiment**: *"Release formula builder to 10 power users who export most. Measure: reduction in exports, time-to-insight, and satisfaction."*
+
+The designer's contextual knowledge turned a generic theme ("users prefer Excel") into a specific, actionable insight.
+
+<Exercise title="Exercise: Climb the Insight Ladder">
+
+Take a finding from your research (or use this one: *"Users spend an average of 12 minutes configuring their dashboard before using it."*)
+
+Use AI to climb each level:
+
+1. **Theme**: Ask AI to identify the pattern
+2. **Insight**: Ask *"Why might users be doing this? What underlying need does this suggest?"*
+3. **Opportunity**: Ask *"What product change would address this insight?"*
+4. **Experiment**: Ask *"How would we test this opportunity with minimal effort?"*
+
+At each level, check: Is AI's answer right? What context is it missing?
+
+</Exercise>
+
+<Callout type="key" title="Reflection">
+AI can generate plausible-sounding insights from any data. The danger is that plausible doesn't mean correct. Your job is to validate AI's leaps against your actual understanding of the user — not just accept the first insight that sounds smart.
+</Callout>
+
+> **Reusable Prompt**: *"Here's a research finding: [data point]. Walk me through the Insight Ladder: (1) What theme does this suggest? (2) What's the underlying 'why' — the insight? (3) What product opportunity does this create? (4) What's the smallest experiment to validate this? Be specific and challenge your own reasoning at each step."*

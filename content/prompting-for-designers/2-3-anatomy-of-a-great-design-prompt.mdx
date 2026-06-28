@@ -1,0 +1,81 @@
+---
+title: "The Anatomy of a Great Design Prompt"
+module: 2
+chapter: "2.3"
+order: 3
+status: "published"
+estimatedMinutes: 10
+---
+
+## A practical framework
+
+Instead of memorizing acronyms, learn the three components that make any design prompt effective. This framework works across ChatGPT, Claude, Cursor, v0, Lovable, and any other AI tool.
+
+<Framework title="Product Surface → Context of Use → Constraints">
+
+**1. Product Surface** — What is being built?
+- The specific screen, component, flow, or feature
+- The design system, platform, and technical stack
+- Where this fits in the broader product
+
+**2. Context of Use** — Who uses it, why, and when?
+- The user's role, expertise, and mental model
+- The job they're trying to accomplish
+- The moment in their workflow when they encounter this
+
+**3. Constraints** — What should it optimize for?
+- Performance requirements, accessibility standards
+- Business metrics it should move
+- What it should explicitly *not* do
+
+</Framework>
+
+## Breaking it down
+
+### Product Surface
+
+This answers: *What are we making?*
+
+> "A settings page for a team collaboration tool. The app uses a left-sidebar navigation pattern with a card-based content area. Built with React and Tailwind."
+
+### Context of Use
+
+This answers: *Who is this for and why do they need it?*
+
+> "Used by team admins (typically engineering managers) who need to manage billing, team members, and integrations. They visit settings infrequently — maybe once a month — so discoverability matters more than efficiency."
+
+### Constraints
+
+This answers: *What are the boundaries?*
+
+> "Must support 3-50 team members in the members list. Billing section must be PCI-compliant — no card numbers displayed in full. Should work on 1280px+ screens. Optimize for clarity over density."
+
+## Real Example
+
+Here's the full prompt assembled:
+
+> *"Design a settings page for a team collaboration tool. The app uses left-sidebar navigation with a card-based content area, built with React and Tailwind.*
+>
+> *This is used by team admins — typically engineering managers — who manage billing, members, and integrations. They visit settings infrequently (monthly), so discoverability matters more than efficiency.*
+>
+> *Constraints: Support 3-50 team members. Billing must be PCI-compliant (no full card numbers). Target 1280px+ screens. Optimize for clarity over density. Include sections for: Profile, Team Members, Billing, Integrations, Notifications."*
+
+This prompt works identically in ChatGPT (for copy/flow), Claude (for strategy), Cursor (for code), v0 (for UI), or Figma AI.
+
+<Exercise title="Exercise: Build Your Prompt">
+
+Pick a screen or feature you need to design. Write a prompt using all three components:
+
+1. **Product Surface** — Describe the specific thing being built (3-4 sentences)
+2. **Context of Use** — Describe the user and their situation (3-4 sentences)
+3. **Constraints** — List 5-7 specific constraints
+
+Run the prompt. Then remove one section at a time and re-run it. Notice how the output degrades as context disappears.
+
+</Exercise>
+
+<Callout type="key" title="Reflection">
+The framework isn't rigid — you don't need all three sections for every prompt. But when your output is weak, check which section you skipped. That's almost always where the problem is.
+</Callout>
+
+> **Reusable Prompt**: *"I'm designing [Product Surface — what it is, what system it's in]. It's used by [Context of Use — who, why, when]. Constraints: [bulleted list]. Generate [specific output: wireframe description / copy / flow / component spec]."*

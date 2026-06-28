@@ -1,0 +1,78 @@
+---
+title: "Few-Shot Prompting"
+module: 2
+chapter: "2.6"
+order: 6
+status: "published"
+estimatedMinutes: 8
+---
+
+## Show, don't tell
+
+One of the most valuable prompting concepts for designers: instead of *describing* what you want, **show examples**.
+
+This is called **few-shot prompting** — giving AI 2-3 examples of the output you want before asking it to generate more.
+
+<Framework title="Few-Shot Prompting">
+
+**Zero-shot** (no examples):
+> "Write a tooltip message."
+
+**Few-shot** (with examples):
+> "Here are 3 tooltip messages that match our voice:
+> 1. 'Your changes save automatically — no need to hit save.'
+> 2. 'Drag to reorder. Your team sees changes in real time.'
+> 3. 'This report updates every hour. Last refresh: 2 min ago.'
+>
+> Write 5 more tooltip messages for these features: [list]."
+
+The few-shot version produces output that matches your existing patterns — tone, length, structure — without you having to describe any of those things.
+
+</Framework>
+
+## Where few-shot shines for designers
+
+### UX Writing
+Show 3 examples of your app's error messages. Ask for 10 more. The AI will match your tone, length, and structure automatically.
+
+### UI Exploration
+Share 3 screenshots of components you like. Describe what makes them work. Ask AI to generate variations that follow the same principles.
+
+### Personas
+Share 2 well-written personas. Ask AI to generate 3 more for different user segments. It'll match the format, depth, and style.
+
+### Research Outputs
+Share a sample insight statement: *"Finance managers skip setup because they need to see value before investing time."* Ask AI to generate insights from new research data in the same format.
+
+## Real Example
+
+**Without few-shot:**
+> "Write onboarding tooltip copy for our project management tool."
+
+**Result**: Generic, corporate-sounding tooltips.
+
+**With few-shot:**
+> "Here's how we write tooltips in our app:
+> - 'Type / to see all the shortcuts. Way faster than clicking.'
+> - 'Mention someone with @ to loop them in. They'll get a notification.'
+> - 'Set a due date and we'll remind you. No more lost tasks.'
+>
+> Write tooltips for these 5 new features: [list]"
+
+**Result**: Tooltips that match the existing casual, helpful, concise voice.
+
+<Exercise title="Exercise: Build a Few-Shot Library">
+
+1. Find 3 examples of great copy, component descriptions, or design decisions from your current product
+2. Use them as few-shot examples in a prompt
+3. Ask AI to generate 5 more in the same style
+4. Rate how well the AI matched the pattern (1-10)
+5. If below 7, add a sentence explaining *why* your examples are good, then re-run
+
+</Exercise>
+
+<Callout type="key" title="Reflection">
+Few-shot prompting is the closest thing to "teaching" AI your design system's voice and patterns. The examples are more powerful than any description you could write.
+</Callout>
+
+> **Reusable Prompt**: *"I'm going to show you 3 examples of [copy/component/pattern] from our product. Study the tone, structure, and style. Then generate [number] more that match the same pattern. Here are the examples: [paste 3 examples]."*

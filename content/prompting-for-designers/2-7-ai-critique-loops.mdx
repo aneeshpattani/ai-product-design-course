@@ -1,0 +1,68 @@
+---
+title: "AI Critique Loops"
+module: 2
+chapter: "2.7"
+order: 7
+status: "published"
+estimatedMinutes: 8
+---
+
+## Your always-available design review
+
+Every designer knows the value of a good critique. But critiques require other people, schedules, and context-sharing. AI gives you an always-available critique partner that can adopt any perspective.
+
+<Framework title="AI Critique Roles">
+
+Use role-based prompts to simulate a full design review:
+
+- **"Act as a PM"** — *"What business questions does this design leave unanswered?"*
+- **"Act as an engineer"** — *"What's technically complex or risky about this design?"*
+- **"Act as a first-time user"** — *"What would confuse someone seeing this for the first time?"*
+- **"Act as an accessibility expert"** — *"What accessibility issues do you see?"*
+- **"Act as a power user"** — *"What's missing for someone who uses this daily?"*
+- **"Act as a skeptic"** — *"What are 5 reasons this design could fail?"*
+
+</Framework>
+
+## Powerful critique prompts
+
+Beyond role-based reviews, these prompts surface real issues:
+
+- *"Critique this flow. Be specific about where users might get confused, drop off, or make errors."*
+- *"Challenge this solution. What fundamentally different approach would solve the same problem?"*
+- *"Find 10 edge cases this design doesn't handle."*
+- *"What assumptions is this design making about the user? Which of those assumptions might be wrong?"*
+- *"If we ship this and it fails, what's the most likely reason?"*
+
+## Real Example
+
+A designer shared a checkout flow with AI and asked for a critique from three perspectives:
+
+**As a PM**: *"The flow doesn't address abandoned carts. 70% of e-commerce carts are abandoned — there's no save-for-later or email recovery mechanism."*
+
+**As an engineer**: *"The address autocomplete will need a third-party API. The multi-currency display requires real-time exchange rates. Have you scoped the API costs?"*
+
+**As a first-time user**: *"Step 3 asks for a phone number but doesn't explain why. For a privacy-conscious user, this could be a drop-off point."*
+
+Three perspectives, three genuinely useful insights, in under 2 minutes.
+
+<Exercise title="Exercise: Run a Solo Design Review">
+
+Take a design you're currently working on. Run it through 3 AI critique perspectives:
+
+1. Ask AI to critique it **as a PM** — focus on business impact
+2. Ask AI to critique it **as the target user** — focus on usability
+3. Ask AI to critique it **as a skeptic** — focus on what could go wrong
+
+For each critique:
+- Which feedback was genuinely useful?
+- Which feedback was generic or unhelpful?
+- What did the AI catch that you had missed?
+
+</Exercise>
+
+<Callout type="key" title="Reflection">
+AI critiques aren't a replacement for real design reviews with your team. But they're an excellent *pre-review* — catching the obvious issues before you present, so the real review can focus on the strategic questions.
+</Callout>
+
+> **Reusable Prompt**: *"I'm sharing a design for [feature/flow]. Review it from three perspectives: (1) a product manager focused on business outcomes, (2) a first-time user encountering this for the first time, (3) a senior designer focused on craft and consistency. For each perspective, give me 3 specific, actionable critiques."*

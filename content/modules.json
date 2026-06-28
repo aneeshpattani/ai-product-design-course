@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "designing-in-the-ai-era",
+    "number": 1,
+    "title": "The AI-Native Design Workflow",
+    "description": "A framing module. See where AI fits into every stage of the product design workflow — from research to ship — and what remains uniquely yours.",
+    "status": "published"
+  },
+  {
+    "slug": "prompting-for-designers",
+    "number": 2,
+    "title": "Prompting for Designers",
+    "description": "Go beyond prompt hacks. Learn context engineering, prompt chaining, few-shot prompting, and AI critique loops — the techniques that actually produce great output.",
+    "status": "published"
+  },
+  {
+    "slug": "ai-for-research-and-synthesis",
+    "number": 3,
+    "title": "AI for Research & Synthesis",
+    "description": "Four workflow-oriented chapters: research planning, analysis, insight generation, and research validation. Real workflows, not theory.",
+    "status": "published"
+  },
+  {
+    "slug": "ai-for-ideation",
+    "number": 4,
+    "title": "AI for Ideation",
+    "description": "Use AI for alternative thinking, edge case discovery, product strategy tradeoffs, and growth thinking. Think differently, not just faster.",
+    "status": "published"
+  },
+  {
+    "slug": "designing-interfaces-with-ai",
+    "number": 5,
+    "title": "Designing Interfaces with AI",
+    "description": "Create high-fidelity interfaces using AI tools, from component design to full screen layouts.",
+    "status": "coming-soon"
+  },
+  {
+    "slug": "vibe-coding-for-designers",
+    "number": 6,
+    "title": "Vibe Coding for Designers",
+    "description": "Bridge the gap between design and code using AI-powered coding tools and workflows.",
+    "status": "coming-soon"
+  },
+  {
+    "slug": "just-enough-frontend",
+    "number": 7,
+    "title": "Just Enough Frontend",
+    "description": "Learn HTML, CSS, Tailwind, component thinking, and responsive design fundamentals to work with AI-generated code.",
+    "status": "coming-soon"
+  },
+  {
+    "slug": "mcp-and-ai-workflows",
+    "number": 8,
+    "title": "MCP & AI Workflows",
+    "description": "Master Model Context Protocol, agents, tool integrations, and workflow orchestration for design.",
+    "status": "coming-soon"
+  },
+  {
+    "slug": "shipping-faster-without-losing-craft",
+    "number": 9,
+    "title": "Shipping Faster Without Losing Craft",
+    "description": "Navigate AI pitfalls, maintain quality control, and develop evaluation frameworks for AI-assisted design.",
+    "status": "coming-soon"
+  }
+]

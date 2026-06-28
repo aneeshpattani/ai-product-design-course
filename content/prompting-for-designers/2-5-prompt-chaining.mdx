@@ -1,0 +1,78 @@
+---
+title: "Prompt Chaining"
+module: 2
+chapter: "2.5"
+order: 5
+status: "published"
+estimatedMinutes: 10
+---
+
+## How advanced users actually work
+
+Research shows that the most effective AI users don't write one big prompt. They **chain** prompts — breaking complex tasks into sequential steps where each output feeds the next.
+
+<Framework title="Prompt Chaining">
+
+Instead of: *"Build me an onboarding flow"*
+
+Chain it:
+
+**Step 1: Research** → "What are the 5 most common onboarding patterns for B2B SaaS tools? For each, explain when it works best."
+
+**Step 2: Flow** → "Based on pattern #3 (progressive disclosure), design a 4-step onboarding flow for [product context]. Define what data is collected at each step and why."
+
+**Step 3: Screens** → "For step 2 of this flow (team setup), describe the screen layout, key components, and interaction states."
+
+**Step 4: Copy** → "Write the heading, subheading, and button copy for each screen in this flow. Use a tone that's confident but not pushy."
+
+**Step 5: Prototype** → "Generate the React + Tailwind code for screen 2, using the copy and layout we've defined."
+
+Each step builds on the last. The AI has cumulative context. The output is dramatically better than a single prompt.
+
+</Framework>
+
+## Why chaining works
+
+1. **Reduces assumptions** — Each step specifies exactly what's needed
+2. **Builds context** — Later steps inherit all the context from earlier steps
+3. **Allows course correction** — You can review and adjust after each step
+4. **Mirrors real workflow** — This is how you'd work with a human collaborator
+
+## Real Example: Redesigning a Settings Page
+
+**Chain:**
+
+1. *"Audit the current settings page. What are the most common complaints about settings pages in SaaS products?"*
+2. *"Based on these pain points, suggest 3 different information architectures for a settings page with these sections: [list]."*
+3. *"Take approach #2. For each section, define the key fields, their types, and the default states."*
+4. *"Design the visual layout for the Account section. Describe component hierarchy, spacing, and interaction patterns."*
+5. *"Write the microcopy for every label, placeholder, helper text, and error state in the Account section."*
+
+Five focused prompts > one vague request.
+
+<Exercise title="Exercise: Chain a Design Task">
+
+Pick a design task you need to complete this week. Break it into a 4-6 step chain:
+
+1. Write each step as a separate prompt
+2. Run step 1 and review the output
+3. Adjust if needed, then feed the result into step 2
+4. Continue through all steps
+
+At the end, compare: How does this output compare to what you'd get from a single prompt?
+
+**Starter chain for any feature:**
+- Step 1: Research the problem space
+- Step 2: Define the user flow
+- Step 3: Design the key screen
+- Step 4: Write the copy
+- Step 5: Identify edge cases
+- Step 6: Generate the prototype
+
+</Exercise>
+
+<Callout type="key" title="Reflection">
+Chaining feels slower at first — writing 5 prompts instead of 1. But the cumulative output quality is dramatically higher because each step is focused and builds on validated context.
+</Callout>
+
+> **Reusable Prompt**: *"I'm going to work through this design task step by step. After each step, I'll review your output and give feedback before we move to the next step. Step 1: [first task]."*

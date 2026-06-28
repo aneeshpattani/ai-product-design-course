@@ -1,0 +1,57 @@
+---
+title: "Why AI Outputs Fail"
+module: 2
+chapter: "2.1"
+order: 1
+status: "published"
+estimatedMinutes: 8
+---
+
+## AI doesn't fail randomly
+
+When AI gives you a bad output, it's not because AI is "dumb." It's because **AI fills information gaps with assumptions**. The less context you provide, the more assumptions it makes — and assumptions are where things go wrong.
+
+<Framework title="The Information Gap Principle">
+
+Every AI output is a function of two things:
+
+1. **What you gave it** — your prompt, context, constraints
+2. **What it assumed** — everything you didn't specify
+
+Bad outputs = too many assumptions. Better outputs = fewer assumptions.
+
+</Framework>
+
+## Real Example
+
+Give any AI the prompt: **"Design a dashboard."**
+
+You'll get 10 wildly different outputs. Why? Because the AI has to assume:
+
+- *What kind* of dashboard? Analytics? Admin? Personal?
+- *Who* is using it? A CEO? A data analyst? A customer?
+- *What data* matters? Revenue? Users? Performance?
+- *What actions* can they take? Filter? Export? Drill down?
+- *What platform*? Web? Mobile? Tablet?
+- *What style*? Minimal? Data-dense? Consumer-friendly?
+
+Each output fills these gaps differently. None of them are "wrong" — they're just solving different problems because you didn't specify *your* problem.
+
+<Exercise title="Exercise: The Dashboard Test">
+
+Try this yourself:
+
+1. Send **"Design a dashboard"** to ChatGPT, Claude, or your preferred AI tool
+2. Generate 5-10 different outputs (or regenerate the same prompt multiple times)
+3. For each output, identify: **What did the AI assume?**
+4. Write down every assumption you find
+
+Now ask: *If you had specified those assumptions upfront, how different would the output be?*
+
+</Exercise>
+
+<Callout type="key" title="Reflection">
+The next time you get a bad AI output, don't blame the AI. Ask yourself: "What information gap did it fill with an assumption?" That's where your prompt needs work.
+</Callout>
+
+> **Reusable Prompt**: *"Before you respond, list every assumption you're making about this request. Then ask me to confirm or correct each one before proceeding."*

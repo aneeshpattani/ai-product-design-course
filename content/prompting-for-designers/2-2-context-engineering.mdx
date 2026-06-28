@@ -1,0 +1,71 @@
+---
+title: "Context Engineering"
+module: 2
+chapter: "2.2"
+order: 2
+status: "published"
+estimatedMinutes: 10
+---
+
+## Beyond prompt engineering
+
+Most AI courses teach **prompt engineering** — clever tricks to word your prompts better. That's the wrong focus.
+
+Modern AI practitioners are shifting to **context engineering** — the practice of structuring the right information so AI has everything it needs to produce great output.
+
+The difference matters:
+
+| Prompt Engineering | Context Engineering |
+|---|---|
+| Focuses on *wording* | Focuses on *information* |
+| "Use this magic phrase" | "Provide these 4 types of context" |
+| Trick-based | Principle-based |
+| Breaks when models update | Works across all models |
+
+<Framework title="The Four Contexts">
+
+Output quality is determined by four types of context — not prompt wording:
+
+1. **Product Context** — What are we building? What does it do? What's the design system? What platform?
+2. **User Context** — Who uses this? What's their role, expertise level, mental model? What job are they hiring this product to do?
+3. **Business Context** — What's the goal? What metrics matter? What's the strategy? What phase is the company in?
+4. **Constraints** — What are the technical limitations? Timeline? Brand guidelines? Accessibility requirements? What should it *not* do?
+
+</Framework>
+
+## Real Example
+
+A designer needed to create an onboarding flow. Here's how context engineering transformed the output:
+
+**Without context:**
+> "Design an onboarding flow for a SaaS product."
+
+**With context engineering:**
+> "**Product**: Expense management platform for mid-market companies (100-1000 employees). Web-first, responsive. Uses a card-based UI system with a blue/white palette.
+>
+> **Users**: Finance managers, typically 35-50 years old, moderate tech comfort. They manage 50-200 expense reports monthly. Their biggest pain is chasing employees for receipts.
+>
+> **Business goal**: Increase onboarding completion from 40% to 70%. Current drop-off happens at bank connection (step 3 of 5).
+>
+> **Constraints**: Maximum 5 screens. Must collect: bank connection, team invites, approval workflow setup. Mobile must work but web is primary. Must comply with SOC2 security requirements — no sensitive data in URLs."
+
+The second prompt doesn't use any "tricks." It just provides the context AI needs to make informed decisions instead of assumptions.
+
+<Exercise title="Exercise: Context Engineering in Practice">
+
+Take a design task you're currently working on. Write out the four contexts:
+
+1. **Product Context** — 3-4 sentences about what the product is
+2. **User Context** — 3-4 sentences about who uses it
+3. **Business Context** — 2-3 sentences about the goal
+4. **Constraints** — A bullet list of limitations
+
+Now use this as the opening context for your next AI prompt. Compare the output quality to prompting without it.
+
+</Exercise>
+
+<Callout type="key" title="Reflection">
+If you only remember one thing from this course: context beats cleverness. A well-contexted simple prompt will always outperform a cleverly-worded prompt with no context.
+</Callout>
+
+> **Reusable Prompt**: *"Here's the context for everything I'll ask you in this conversation: [Product Context]. [User Context]. [Business Context]. [Constraints]. Confirm you understand this context before we begin."*

@@ -1,0 +1,80 @@
+---
+title: "Prompting as Collaboration"
+module: 2
+chapter: "2.4"
+order: 4
+status: "published"
+estimatedMinutes: 10
+---
+
+## Stop trying to get it right the first time
+
+The biggest mistake designers make with AI isn't writing bad prompts — it's treating each prompt as a one-shot attempt. The best results come from **conversation**.
+
+<Framework title="The Collaboration Loop">
+
+The best AI-assisted design follows this pattern:
+
+**Prompt** → Review → **Challenge** → Refine → **Challenge** → Refine → Ship
+
+Every cycle makes the output better. The first response is a draft, not a deliverable.
+
+</Framework>
+
+## How to challenge AI
+
+Don't just accept what AI gives you. Push back the same way you would in a design critique:
+
+- *"What's wrong with this approach?"*
+- *"Give me 3 alternatives that take a fundamentally different direction"*
+- *"What edge cases does this miss?"*
+- *"How would a first-time user experience this?"*
+- *"What would a skeptical PM say about this?"*
+- *"Make this simpler — I want half the elements"*
+- *"This feels generic. What would make it distinctive?"*
+
+## Real Example: UX Writing
+
+**Prompt**: *"Write an error message for a failed payment on our checkout page. The user is a small business owner buying a monthly subscription."*
+
+**AI Response 1**: "Payment failed. Please try again or use a different payment method."
+
+**Challenge**: *"This is too generic. Our brand voice is warm and direct. The user just had their card declined — they're probably anxious. How can we be reassuring while still being clear about next steps?"*
+
+**AI Response 2**: "We couldn't process your payment — this sometimes happens with daily spending limits or expired cards. You can try again, update your card details, or reach out and we'll help sort it out."
+
+**Refine**: *"Better. But 'sort it out' is too casual for a payment context. And can we acknowledge that their data is safe?"*
+
+**AI Response 3**: "We couldn't process your payment. Don't worry — no charge was made. This sometimes happens with spending limits or expired cards. Try again, update your payment details, or contact our team for help."
+
+Three rounds. Each one better. That's the collaboration loop.
+
+## Real Example: Product Flows
+
+**Prompt**: *"Design a user flow for inviting team members to a project management tool."*
+
+**Challenge 1**: *"This assumes the inviter knows everyone's email. What if they want to share a link instead?"*
+
+**Challenge 2**: *"What happens when someone is invited but already has an account? What about when they're invited but their company uses SSO?"*
+
+**Challenge 3**: *"This flow has 6 steps. Can we get it to 3 without losing functionality?"*
+
+Each challenge surfaces a real product concern. AI adapts. You direct.
+
+<Exercise title="Exercise: The 3-Round Rule">
+
+For your next AI interaction, commit to at least 3 rounds:
+
+1. **Round 1**: Give your initial prompt with context
+2. **Round 2**: Challenge the response — find a weakness and push back
+3. **Round 3**: Refine based on what improved and what still needs work
+
+Compare the Round 1 output to the Round 3 output. How much better is it?
+
+</Exercise>
+
+<Callout type="key" title="Reflection">
+If you're copy-pasting the first AI response, you're using AI like a vending machine. The real value comes from the conversation — each round of challenge and refinement.
+</Callout>
+
+> **Reusable Prompt**: *"I'm going to share a design with you. I want you to review it like a senior designer in a critique session. Be specific about what works, what doesn't, and what alternatives I should consider. Don't be polite — be useful."*

@@ -1,0 +1,69 @@
+---
+title: "Product Strategy & Tradeoffs"
+module: 4
+chapter: "4.3"
+order: 3
+status: "published"
+estimatedMinutes: 8
+---
+
+## Design is tradeoffs
+
+Every design decision involves tradeoffs. Simplicity vs. power. Speed vs. thoroughness. Consistency vs. flexibility. AI can help you **see and articulate** tradeoffs you might otherwise make unconsciously.
+
+<Framework title="Tradeoff Analysis">
+
+For any design decision, ask AI:
+
+> *"What tradeoffs does this design introduce? What does it optimize for, and what does it sacrifice?"*
+
+Then go deeper:
+
+> *"For each tradeoff, who benefits and who is disadvantaged? Is this the right tradeoff for our target user?"*
+
+</Framework>
+
+## Strategic prompts for designers
+
+These prompts elevate your ideation from feature design to product strategy:
+
+- *"What tradeoffs does this approach introduce?"* — Surface the hidden costs of a decision
+- *"What's the second-order effect of this change?"* — Think beyond the immediate impact
+- *"If a competitor copied this feature, what would make ours better?"* — Find your defensible angle
+- *"What would make a user choose us over [alternative]?"* — Sharpen your value proposition
+- *"What does this design assume about how our product evolves?"* — Future-proof your decisions
+
+## Real Example
+
+A designer proposed a drag-and-drop kanban board for a task management app. AI's tradeoff analysis:
+
+**Optimizes for**: Visual organization, spatial memory, quick status changes, familiar pattern
+
+**Sacrifices**: 
+- Keyboard accessibility (drag-and-drop is hard to make accessible)
+- Scalability (kanban boards break with 100+ items)
+- Mobile experience (drag-and-drop is awkward on touch)
+- Speed for power users (keyboard shortcuts are faster than dragging)
+
+**Second-order effect**: Teams might create too many columns (status overload) because the UI makes it easy.
+
+**Strategic question**: *"Your power users manage 200+ tasks. A kanban board serves users with fewer than 30 tasks well but degrades for your most valuable users. Is this the right tradeoff?"*
+
+This analysis changed the designer's approach: they built a kanban view as one option alongside a list view and a timeline view, with keyboard shortcuts for all status changes.
+
+<Exercise title="Exercise: Tradeoff Analysis">
+
+Pick a design decision you've recently made (or are about to make).
+
+1. Ask AI: *"What tradeoffs does this design introduce?"*
+2. For each tradeoff, evaluate: *"Is this the right tradeoff for our users?"*
+3. Ask: *"What's a different approach that would make the opposite tradeoff?"*
+4. Decide: Which tradeoff set is more aligned with your product strategy?
+
+</Exercise>
+
+<Callout type="key" title="Reflection">
+The best designers don't avoid tradeoffs — they make them consciously. AI helps you see the tradeoffs that your intuition makes invisible, so you can decide deliberately instead of accidentally.
+</Callout>
+
+> **Reusable Prompt**: *"I'm designing [feature]. Here's my approach: [description]. Analyze the tradeoffs: What does this optimize for? What does it sacrifice? Who benefits and who is disadvantaged? What's the second-order effect? Then suggest an alternative approach that makes the opposite set of tradeoffs."*
